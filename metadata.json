@@ -1,0 +1,6 @@
+{
+  "name": "The Newspaper",
+  "description": "A monochrome broadsheet news dashboard styled like a classic print newspaper, featuring live category feeds, grayscale photography, search, bookmarks, and reading history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
