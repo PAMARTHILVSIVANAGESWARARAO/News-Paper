@@ -2,6 +2,10 @@
 
 A responsive, minimalist, monochrome broadsheet news dashboard built with **React**, **Vite**, **TypeScript**, **Tailwind CSS v4**, and **DaisyUI v5**. Inspired by classic print newspapers, it pairs crisp serif typography, hairline rules, and grayscale-filtered photography with direct live news API feeds and browser-local reading tools.
 
+
+<a href="https://news-paper-yjm5.onrender.com/">
+  <img src="./thumbnail.png" alt="ThumbNail"/>
+  </a>
 ---
 
 ## Table of Contents
